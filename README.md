@@ -40,7 +40,7 @@ app/
 ### With Docker (Recommended)
 ```bash
 # 1. Clone & setup
-git clone <repo-url>
+git clone https://github.com/yahyoHakimov/note-taking-nats.git
 cd markdown-notes-nats
 
 # 2. Create .env
